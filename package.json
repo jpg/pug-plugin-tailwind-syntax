@@ -1,0 +1,28 @@
+{
+  "name": "pug-plugin-tailwind-syntax",
+  "version": "1.0.0",
+  "description": "A Pug plugin that allows you to use Tailwind CSS arbitrary values, fractions, and responsive modifiers in Pug's dot notation.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "pug",
+    "tailwind",
+    "tailwindcss",
+    "eleventy",
+    "plugin",
+    "syntax",
+    "regex"
+  ],
+  "author": "John Philip Green",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jpg/pug-plugin-tailwind-syntax.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jpg/pug-plugin-tailwind-syntax/issues"
+  },
+  "homepage": "https://github.com/jpg/pug-plugin-tailwind-syntax#readme"
+}
