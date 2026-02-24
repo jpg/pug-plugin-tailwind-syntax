@@ -1,6 +1,6 @@
 {
   "name": "pug-plugin-tailwind-syntax",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Pug plugin that allows you to use Tailwind CSS arbitrary values, fractions, and responsive modifiers in Pug's dot notation.",
   "main": "index.js",
   "scripts": {
